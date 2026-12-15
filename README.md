@@ -30,7 +30,7 @@ You can also operate the graph editor from the minimap.
 
 ## Requirement
 
-Target version : UE5.0 ～ 5.9<br>
+Target version : UE5.0 ～ 5.9  
 Target platform : Windows, Mac, Linux  
 
 A large number of keyboard shortcuts have been added in UE5.8, and this plug-in and keys may overlap, so if the shortcut keys do not work, please check the settings.  
@@ -140,14 +140,11 @@ Unless explicitly stated otherwise, all documentation content in this repository
 
 ## History
 
-- (2026/12/15) v3.0
-  GraphMinimap 3.0 supports UE5.0–5.9 and drops support for UE4.27.<br>
-  The minimap now draws the graph directly in Slate, removing the previous render target size limit. Large graphs use incremental updates.<br>
-  Added Show Connections to toggle wires on the minimap.<br>
+- (2026/12/15) v3.0  
+  Added support for UE5.9 and ended support for UE4.27.  
+  The minimap now draws the graph directly in Slate, removing the previous render target size limit. Large graphs use incremental updates.  
+  Added Show Connections to toggle wires on the minimap.  
   The mouse wheel now zooms the graph in Resizable mode too. Default Rendering Scale and Max Graph Size are hidden. Existing values are preserved.
-
-- (2026/12/13) v2.3
-  Added support for UE5.9
 
 - (2026/06/20) v2.2
   Added support for UE5.8
