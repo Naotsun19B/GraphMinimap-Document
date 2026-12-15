@@ -1,4 +1,4 @@
-![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.9-0e1128?logo=unrealengine&logoColor=white)
+![UE Version](https://img.shields.io/badge/Unreal%20Engine-5.0--5.9-0e1128?logo=unrealengine&logoColor=white)
 [![License: Fab Standard License (Fab EULA)](https://img.shields.io/badge/License-Fab%20Standard%20License%20%28Fab%20EULA%29-blue)](https://www.fab.com/eula)
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/Naotsun_UE?style=social)](https://twitter.com/Naotsun_UE)
 
@@ -30,7 +30,7 @@ You can also operate the graph editor from the minimap.
 
 ## Requirement
 
-Target version : UE4.27 ～ 5.9    
+Target version : UE5.0 ～ 5.9<br>
 Target platform : Windows, Mac, Linux  
 
 A large number of keyboard shortcuts have been added in UE5.8, and this plug-in and keys may overlap, so if the shortcut keys do not work, please check the settings.  
@@ -57,7 +57,7 @@ The minimap is hidden.
 https://user-images.githubusercontent.com/51815450/177293227-29e3eaf7-1f49-45fe-b529-76a5a516bc8b.mp4
 
 You can resize the minimap by dragging.  
-You can change the drawing scale of the minimap by scrolling the mouse.  
+Scroll over the minimap to zoom the graph editor.
 
 ### Visible
 
@@ -108,15 +108,14 @@ The shortcut keys introduced in "Functions And Usage" can be changed from the ke
 |--------------------------------|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Graph Minimap                  | Default Graph Minimap State | The default minimap state used when the minimap state is not cached.                                                                                                                                          |
 |                                | Default Graph Minimap Size  | The size of the minimap to display on the graph editor.                                                                                                                                                       |
-|                                | Default Rendering Scale     | The default minimap drawing scale used when the minimap drawing scale is not saved. You can use the minimap with graphs that are larger than the Max Graph Size by reducing the drawing scale of the minimap. |
 |                                | Keep Graph Minimap State    | Whether to restore the state of the minimap for each graph at the next startup.                                                                                                                               |
 |                                | Clear Cache File Button     | Delete the cached minimap data.                                                                                                                                                                               |
-|                                | Max Graph Size              | Maximum size of graph that can be drawn in the minimap. If set it too high, you may run out of video memory and crash.                                                                                        |
 |                                | Minimap Alignment           | The position on which the minimap is displayed in the graph editor.                                                                                                                                           |
 |                                | Minimap Opacity             | The opacity of the minimap to display on the graph editor.                                                                                                                                                    |
 |                                | Minimap Tint Color          | The tint color of the minimap to display on the graph editor.                                                                                                                                                 |
 |                                | Mode Icon Size              | The size of the mode icon displayed in the upper left of the minimap.                                                                                                                                         |
 |                                | Padding                     | The size of the margin applied when drawing the graph.                                                                                                                                                        |
+|                                | Show Connections            | Show wires between nodes on the minimap. Enabled by default. |
 |                                | Mode Icon Tint Color        | The tint color of the mode icon displayed in the upper left of the minimap.                                                                                                                                   |
 |                                | Camera Bounds Color         | The color of camera bounds displayed on the minimap.                                                                                                                                                          |
 |                                | Camera Bounds Thickness     | The thickness of camera bounds displayed on the minimap.                                                                                                                                                      |
@@ -140,6 +139,12 @@ Unless explicitly stated otherwise, all documentation content in this repository
 [Naotsun](https://twitter.com/Naotsun_UE)
 
 ## History
+
+- (2026/12/15) v3.0
+  GraphMinimap 3.0 supports UE5.0–5.9 and drops support for UE4.27.<br>
+  The minimap now draws the graph directly in Slate, removing the previous render target size limit. Large graphs use incremental updates.<br>
+  Added Show Connections to toggle wires on the minimap.<br>
+  The mouse wheel now zooms the graph in Resizable mode too. Default Rendering Scale and Max Graph Size are hidden. Existing values are preserved.
 
 - (2026/12/13) v2.3
   Added support for UE5.9

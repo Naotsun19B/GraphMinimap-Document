@@ -1,4 +1,4 @@
-![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.9-0e1128?logo=unrealengine&logoColor=white)
+![UE Version](https://img.shields.io/badge/Unreal%20Engine-5.0--5.9-0e1128?logo=unrealengine&logoColor=white)
 [![License: Fab Standard License (Fab EULA)](https://img.shields.io/badge/License-Fab%20Standard%20License%20%28Fab%20EULA%29-blue)](https://www.fab.com/eula)
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/Naotsun_UE?style=social)](https://twitter.com/Naotsun_UE)
 
@@ -30,7 +30,7 @@
 
 ## 動作環境
 
-対象バージョン : UE4.27 ～ 5.9    
+対象バージョン : UE5.0 ～ 5.9<br>
 対象プラットフォーム : Windows, Mac, Linux
 
 UE5.8でキーボードショートカットが大量に追加されており、本プラグインとキーが被っている場合があるため、ショートカットキーが動作しない場合は設定をご確認ください。  
@@ -57,7 +57,7 @@ UE5.8でキーボードショートカットが大量に追加されており、
 https://user-images.githubusercontent.com/51815450/177293227-29e3eaf7-1f49-45fe-b529-76a5a516bc8b.mp4
 
 ドラッグ操作でミニマップのサイズを変更することができます。  
-マウススクロールでミニマップの描画スケールを変更することができます。
+ミニマップ上でマウスホイールを回すと、グラフエディタをズームできます。
 
 ### Visible
 
@@ -108,15 +108,14 @@ https://user-images.githubusercontent.com/51815450/177293513-ee3428b1-7757-42d8-
 |--------------------------------|-----------------------------|---------------------------------------------------------------------------------------------------------------|
 | Graph Minimap                  | Default Graph Minimap State | ミニマップのモードが保存されていない時に使用されるデフォルトのミニマップのモード。                                                                     |
 |                                | Default Graph Minimap Size  | ミニマップのサイズが保存されていない時に使用されるデフォルトのミニマップのサイズ。                                                                     |
-|                                | Default Rendering Scale     | ミニマップの描画スケールが保存されていない時に使用されるデフォルトのミニマップの描画スケール。ミニマップの描画スケールを小さくすることでMax Graph Sizeよりも大きなサイズのグラフでミニマップを使用できます。 |
 |                                | Keep Graph Minimap State    | 次回の起動時に各グラフのミニマップの状態を復元するかどうか。                                                                                |
 |                                | Clear Cache File Button     | 保存されたミニマップのデータを削除します。                                                                                         |
-|                                | Max Graph Size              | ミニマップに描画できるグラフの最大サイズ。サイズが大きすぎると、ビデオメモリが不足してクラッシュする可能性があります。                                                   |
 |                                | Minimap Alignment           | ミニマップがグラフエディタに表示される位置。                                                                                        |
 |                                | Minimap Opacity             | グラフエディタに表示するミニマップの不透明度。                                                                                       |
 |                                | Minimap Tint Color          | グラフエディタに表示するミニマップの色合い。                                                                                        |
 |                                | Mode Icon Size              | ミニマップの左上に表示されるモードアイコンのサイズ。                                                                                    |
 |                                | Padding                     | グラフを描画する時に適用される余白のサイズ。                                                                                        |
+|                                | Show Connections            | ミニマップにノード間の接続線を表示します。初期設定はオンです。 |
 |                                | Mode Icon Tint Color        | ミニマップの左上に表示されるモードアイコンの色合い。                                                                                    |
 |                                | Camera Bounds Color         | ミニマップ上に表示されるカメラの境界の色。                                                                                         |
 |                                | Camera Bounds Thickness     | ミニマップに表示されるカメラ境界の線の太さ。                                                                                        |
@@ -140,6 +139,12 @@ https://user-images.githubusercontent.com/51815450/177293513-ee3428b1-7757-42d8-
 [Naotsun](https://twitter.com/Naotsun_UE)
 
 ## 履歴
+
+- (2026/12/15) v3.0
+  UE5.0〜5.9に対応し、UE4.27のサポートを終了しました。<br>
+  Slateでグラフを直接描画するように変更し、従来の描画サイズの上限をなくしました。大規模なグラフでは、変更のあった部分を中心に更新します。<br>
+  Show Connectionsで接続線の表示を切り替えられるようになりました。<br>
+  Resizableでもマウスホイールでグラフをズームできます。Default Rendering ScaleとMax Graph Sizeは設定画面から非表示になり、以前の設定値は保持されます。
 
 - (2026/12/13) v2.3  
   UE5.9に対応しました
