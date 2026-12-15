@@ -146,7 +146,7 @@ Unless explicitly stated otherwise, all documentation content in this repository
   Added Show Connections to toggle wires on the minimap.  
   The mouse wheel now zooms the graph in Resizable mode too. Default Rendering Scale and Max Graph Size are hidden. Existing values are preserved.
 
-- (2026/06/20) v2.2
+- (2026/06/20) v2.2  
   Added support for UE5.8
 
 - (2025/11/20) v2.1  
